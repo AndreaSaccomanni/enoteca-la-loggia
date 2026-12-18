@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Contatti &#8211; Enoteca La Loggia</title>
+  <meta name="description" content="Contatta Enoteca La Loggia a Orvieto: Corso Cavour 129 e sede amministrativa in Via dei Lanaioli 11. Inviaci un messaggio.">
+  <meta name="theme-color" content="#0b1410">
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Enoteca La Loggia — home">
+        <img class="brand__mark" src="assets/img/logo.png" alt="" width="38" height="48">
+        <span class="brand__text">
+          <span class="brand__top">Enoteca</span>
+          <span class="brand__name">La Loggia</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Principale">
+        <a class="nav__link" href="index.html">home</a>
+        <a class="nav__link" href="chi-siamo.html">Chi siamo</a>
+        <a class="nav__link" href="osteria.html">Osteria</a>
+        <a class="nav__link" href="enoteca.html">Enoteca</a>
+        <a class="nav__link" href="toscaia.html">Il Toscaia</a>
+        <a class="nav__link" href="contatti.html" aria-current="page">Contatti</a>
+      </nav>
+      <a class="btn btn--paper btn--sm header-cta" href="#contact-form">
+        Scrivici
+        <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
+        <span data-menu-label>Menu</span>
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" aria-label="Menu di navigazione">
+    <nav class="mobile-nav__links" aria-label="Mobile">
+      <a class="mobile-nav__link" href="index.html">home <span>01</span></a>
+      <a class="mobile-nav__link" href="chi-siamo.html">Chi siamo <span>02</span></a>
+      <a class="mobile-nav__link" href="osteria.html">Osteria <span>03</span></a>
+      <a class="mobile-nav__link" href="enoteca.html">Enoteca <span>04</span></a>
+      <a class="mobile-nav__link" href="toscaia.html">Il Toscaia <span>05</span></a>
+      <a class="mobile-nav__link" href="contatti.html" aria-current="page">Contatti <span>06</span></a>
+    </nav>
+    <div class="mobile-nav__foot">
+      <a href="tel:+390763341950">Tel +39 0763 341950</a>
+      <a href="mailto:info@enotecalaloggia.it">info@enotecalaloggia.it</a>
+      <span>Corso Cavour, 129 &#8212; 05018 Orvieto (TR)</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero page-hero--compact" aria-labelledby="page-title">
+      <div class="container">
+        <h1 id="page-title" data-hero style="--d: 0ms">Ci piacerebbe sentire la tua opinione</h1>
+      </div>
+    </section>
+
+    <section class="section bg-paper on-paper">
+      <div class="container">
+        <div class="contact-layout">
+          <div>
+            <h2 data-reveal>Ci trovi qui</h2>
+            <div class="contact-cards" data-reveal>
+              <div class="contact-card">
+                <h3>Enoteca La Loggia S.r.l.</h3>
+                <address>Corso Cavour, 129<br>05018 Orvieto (TR)</address>
+                <div class="contact-card__lines">
+                  <span>Tel <a href="tel:+390763341950">+39 0763 341950</a></span>
+                  <span>mail: <a href="mailto:laura@enotecalaloggia.it">laura@enotecalaloggia.it</a></span>
+                </div>
+              </div>
+              <div class="contact-card">
+                <h3>Sede Amministrativa e Magazzino</h3>
+                <address>Via dei Lanaioli, 11<br>Zona Industriale Fontanelle di Bardano<br>05018 Orvieto TR</address>
+                <div class="contact-card__lines">
+                  <span>Tel <a href="tel:+390763341657">+39 0763 341657</a></span>
+                  <span>Fax <a href="tel:+390763344371">+39 0763 344371</a></span>
+                  <span>email: <a href="mailto:info@enotecalaloggia.it">info@enotecalaloggia.it</a></span>
+                </div>
+              </div>
+            </div>
+            <div class="map-frame" data-reveal>
+              <iframe title="Mappa: Enoteca La Loggia, Corso Cavour 129, Orvieto" src="https://www.openstreetmap.org/export/embed.html?bbox=12.1070%2C42.7162%2C12.1168%2C42.7214&amp;layer=mapnik&amp;marker=42.7190%2C12.1118"></iframe>
+            </div>
+          </div>
+
+          <div>
+            <p class="wine-hero__igp" style="color: var(--accent)" data-reveal>Form Contatti</p>
+            <form class="form" id="contact-form" data-contact-form data-reveal>
+              <h2>Inviaci un messaggio</h2>
+              <div class="field">
+                <label for="contact-name">Nome</label>
+                <input id="contact-name" name="nome" type="text" placeholder="nome" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" placeholder="someone@example.com" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="contact-site">Sito web</label>
+                <input id="contact-site" name="sito" type="url" placeholder="http://yourwebsite.com" autocomplete="url">
+              </div>
+              <div class="field">
+                <label for="contact-message">Messaggio</label>
+                <textarea id="contact-message" name="messaggio" placeholder="Messaggio" required></textarea>
+              </div>
+              <label class="checkbox">
+                <input type="checkbox" name="privacy" required>
+                <span>Fleggare per dichiarare di aver letto l&#8217;informativa Privacy specifica per Richiesta Informazioni</span>
+              </label>
+              <p class="form__note"><a href="https://www.enotecalaloggia.it/privacy-policy-2/" target="_blank" rel="noopener">Informativa Privacy</a></p>
+              <div class="form__actions">
+                <button class="btn" type="submit">
+                  Invia il messaggio
+                  <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+                </button>
+                <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__col">
+          <a class="footer__brand" href="index.html" aria-label="Enoteca La Loggia — home">
+            <img src="assets/img/logo.png" alt="" width="46" height="58">
+            <span class="brand__text">
+              <span class="brand__top">Enoteca</span>
+              <span class="brand__name">La Loggia</span>
+            </span>
+          </a>
+          <p class="footer__tagline">Noi siamo sinonimo di qualit&#224;</p>
+        </div>
+        <div class="footer__col">
+          <h2>Enoteca La Loggia S.r.l.</h2>
+          <address>Corso Cavour, 129<br>05018 Orvieto (TR)</address>
+          <div class="footer__links">
+            <a href="tel:+390763341950">Tel +39 0763 341950</a>
+            <a href="mailto:laura@enotecalaloggia.it">mail: laura@enotecalaloggia.it</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h2>Sede Amministrativa e Magazzino</h2>
+          <address>Via dei Lanaioli, 11<br>Zona Industriale Fontanelle di Bardano<br>05018 Orvieto TR</address>
+          <div class="footer__links">
+            <a href="tel:+390763341657">Tel +39 0763 341657</a>
+            <a href="tel:+390763344371">Fax +39 0763 344371</a>
+            <a href="mailto:info@enotecalaloggia.it">email: info@enotecalaloggia.it</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h2>Facebook &#183; Twitter &#183; Youtube</h2>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/enotecalaloggia" target="_blank" rel="noopener">Facebook</a>
+            <span class="footer__social-label">Twitter</span>
+            <span class="footer__social-label">Youtube</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__legal">
+          <a href="https://www.enotecalaloggia.it/termini-e-condizioni/" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+          <a href="https://www.enotecalaloggia.it/privacy-policy-2/" target="_blank" rel="noopener">Privacy policy</a>
+          <a href="https://www.enotecalaloggia.it/wp-content/uploads/2025/03/VDS09-Informativa-Videosorveglianza-visitatori.pdf" target="_blank" rel="noopener">Informativa Videosorveglianza visitatori</a>
+        </div>
+        <div class="footer__lang">
+          <a href="https://www.enotecalaloggia.it/en/" hreflang="en" target="_blank" rel="noopener">English</a>
+          <span aria-hidden="true">&#183;</span>
+          <a href="index.html" aria-current="true">Italiano</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

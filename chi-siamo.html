@@ -18,25 +18,23 @@
 
   <header class="site-header" data-header>
     <div class="site-header__inner">
+      <nav class="nav nav--left" aria-label="Principale">
+        <a class="nav__link" href="index.html">home</a>
+        <a class="nav__link" href="chi-siamo.html" aria-current="page">Chi siamo</a>
+        <a class="nav__link" href="osteria.html">Osteria</a>
+      </nav>
       <a class="brand" href="index.html" aria-label="Enoteca La Loggia — home">
-        <img class="brand__mark" src="assets/img/logo.png" alt="" width="38" height="48">
+        <img class="brand__mark" src="assets/img/logo.png" alt="" width="34" height="43">
         <span class="brand__text">
           <span class="brand__top">Enoteca</span>
           <span class="brand__name">La Loggia</span>
         </span>
       </a>
-      <nav class="nav" aria-label="Principale">
-        <a class="nav__link" href="index.html">home</a>
-        <a class="nav__link" href="chi-siamo.html" aria-current="page">Chi siamo</a>
-        <a class="nav__link" href="osteria.html">Osteria</a>
+      <nav class="nav nav--right" aria-label="Sezioni">
         <a class="nav__link" href="enoteca.html">Enoteca</a>
         <a class="nav__link" href="toscaia.html">Il Toscaia</a>
         <a class="nav__link" href="contatti.html">Contatti</a>
       </nav>
-      <a class="btn btn--paper btn--sm header-cta" href="contatti.html">
-        Scrivici
-        <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-      </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>
         <span data-menu-label>Menu</span>
         <span class="menu-toggle__bars" aria-hidden="true"></span>
